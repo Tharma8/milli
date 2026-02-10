@@ -1,0 +1,8 @@
+{
+  "name": "MILLS BTC - Advanced Crypto Platform",
+  "description": "A high-end cryptocurrency platform featuring educational resources, detailed trading dashboards, and AI-driven market insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
